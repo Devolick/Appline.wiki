@@ -4,6 +4,8 @@
 
 This library will help create a connection between applications for data exchange between private and complex objects with Anonymous Pipes.
 
+## [Nuget](https://www.nuget.org/packages/Appline/)
+
 ## Objects
 **LineFactory** - _A factory for creating lines, both for the starting point and for the end point._
 
