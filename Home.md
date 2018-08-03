@@ -2,7 +2,7 @@
 
 ## What is it?
 
-This library will help create a connection between applications for data exchange, such as messages and complex objects by anonymous pipes.
+Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects.
 
 ## Nuget
 [https://www.nuget.org/packages/Appline/](https://www.nuget.org/packages/Appline/)
