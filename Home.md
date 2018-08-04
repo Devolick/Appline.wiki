@@ -2,7 +2,7 @@
 
 ## What is it?
 
-Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects.
+Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects. Anonymous pipes provide interprocess communication on a local computer.
 
 ## Nuget
 [https://www.nuget.org/packages/Appline/](https://www.nuget.org/packages/Appline/)
@@ -22,6 +22,7 @@ _Events_
 * Disconnected - It will be called when the connection fails.
 * Message - It will be called when a string is received.
 * ContextChanges - It will be called when the context object is received.
+* Exception - It will be called when the line throw any exception
 
 **MessageLine/ContextLine** - The main objects to work for and will come changes. Please note, it is important to understand that changing data at the ends of lines can lead to recursion. In order to prevent recursion, use a stub. An example of the work will follow the link below.
 
