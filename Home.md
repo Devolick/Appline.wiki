@@ -4,7 +4,7 @@
 
 Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects. Anonymous pipes provide interprocess communication on a local computer.
 
-![Diagram](https://drive.google.com/open?id=1fORVEZdJVQGUeJi5AieIslqWRHUL3eqr)
+![Diagram](https://github.com/Devolick/Docs/blob/master/ApplineCommunicationDiagram.png)
 
 ## Nuget
 [https://www.nuget.org/packages/Appline/](https://www.nuget.org/packages/Appline/)
