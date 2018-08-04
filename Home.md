@@ -16,7 +16,7 @@ _Static Methods_
 * Launcher - Create a starting point. In the parameters we specify the path to the second application, the timeout allocated for the execute, additional arguments for second application and the event object that you can listen to.
 * Application - Create an endpoint. Create this object as close as possible to the input point and transfer the passed parameters from the starting point to the object, as well as the object for listening.
 
-**NotifyMessage/NotifyContext** - This object registers events for listening. It is preferable to create it before starting the factory to create a line.
+**NotifyMessage/NotifyContext** - _This object registers events for listening. It is preferable to create it before starting the factory to create a line._
 
 _Events_
 * Timeout - It will be called if the start fails for the allotted time.
@@ -26,7 +26,7 @@ _Events_
 * ContextChanges - It will be called when the context object is received.
 * Exception - It will be called when the line throw any exception
 
-**MessageLine/ContextLine** - The main objects to work for and will come changes. Please note, it is important to understand that changing data at the ends of lines can lead to recursion. In order to prevent recursion, use a stub. An example of the work will follow the link below.
+**MessageLine/ContextLine** - _The main objects to work for and will come changes. Please note, it is important to understand that changing data at the ends of lines can lead to recursion. In order to prevent recursion, use a stub. An example of the work will follow the link below._
 
 _Properties_
 * Notify - The notification object.
