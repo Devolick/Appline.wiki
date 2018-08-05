@@ -35,9 +35,8 @@ _Properties_
 * IsLauncher - Indicates whether this line is the main line.
 
 _Methods_
-* Send - Sends the string to the other end of the line.
+* Send - Sends the string/object to the other end of the line.
 * Close - Closes the line.
-* SaveChanges - Sends the object to the other end of the line.
 
 ## Author
 Dzmitry Dym - mailto:devolick@gmail.com
