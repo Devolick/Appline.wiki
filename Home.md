@@ -38,9 +38,6 @@ _Methods_
 * Send - Sends the string/object to the other end of the line.
 * Close - Closes the line.
 
-## Author
-Dzmitry Dym - mailto:devolick@gmail.com
-
 ## License
 [Mit](https://raw.githubusercontent.com/Devolick/Appline/master/LICENSE)
 
