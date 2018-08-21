@@ -2,7 +2,7 @@
 
 ## What is it?
 
-Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects. Anonymous pipes provide interprocess communication on a local computer.
+Appline allow to communicate between processes with Anonymous Pipes, to send messages or complex objects. Anonymous pipes provide interprocess communication on a local computer. To present how to use such a mechanism, you can use the example: Steam(Launcher) > Dota2.exe(Application). So you can be notified for any changes in your game or collect analytic information.
 
 ![Diagram](https://github.com/Devolick/Docs/blob/master/ApplineCommunicationDiagram.png)
 
