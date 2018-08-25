@@ -37,6 +37,3 @@ _Methods_
 
 ## License
 [Mit](https://raw.githubusercontent.com/Devolick/Appline/master/LICENSE)
-
-## Download 
-[Example Zip Archive](https://drive.google.com/open?id=1mHR_3qyz2Q9wfL27A5lO154rLUF5Q4rK)
